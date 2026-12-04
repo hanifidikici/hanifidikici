@@ -48,6 +48,18 @@ Regression of building heating and cooling loads with Gradient Boosting.
 
 `Python` `Jupyter` `Gradient Boosting`
 
+## 📚 Learning Resources
+
+Interactive, from-scratch study sites (in Turkish) that I build and maintain — all collected at **[hanifidikici.github.io](https://hanifidikici.github.io/)**.
+
+| Site | Topic |
+|---|---|
+| [APDL 2D Çizim Rehberi](https://hanifidikici.github.io/apdl-2d-cizim/) | Learning Ansys MAPDL by drawing three 2D parts step by step |
+| [ANSYS Mesh Rehberi](https://hanifidikici.github.io/ansys-mesh-rehberi/) | Element types, mesh quality metrics and convergence |
+| [Sonlu Elemanlar Çalışma Defteri](https://hanifidikici.github.io/sonlu-elemanlar/) | FEM fundamentals and the direct formulation |
+| [Mühendislik Matematiği I](https://hanifidikici.github.io/muhendislik-matematigi-1/) | Vector calculus in 16 lessons with interactive 3D figures |
+| [Mühendislik Matematiği I · Sınav Hazırlığı](https://hanifidikici.github.io/muhendislik-matematigi-sinav/) | Worked exam-style problems, question bank and mock exams |
+
 ## 🇹🇷 Hakkımda
 
 Makine mühendisiyim ve İstanbul Üniversitesi-Cerrahpaşa'da tezli yüksek lisans yapıyorum. Sonlu elemanlar analizi (ANSYS), mekanik titreşim ve enerji sistemleri alanındaki mühendislik bilgimi veri analitiği ve makine öğrenmesiyle birleştiriyorum. Projelerimin çoğu Türkçe raporlu ve etkileşimli sitelidir.
