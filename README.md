@@ -2,13 +2,14 @@
 
 **Mechanical Engineer** · M.Sc. (thesis) student at **İstanbul University-Cerrahpaşa**
 
-I combine **engineering analysis** — finite element analysis, mechanical vibrations and energy systems — with **data analytics & machine learning** to build models that are both physically grounded and data-driven.
+I combine **engineering analysis** — finite element analysis, mechanical vibrations and energy systems — with **data analytics & machine learning** to build models that are both physically grounded and data-driven. On the side, I build small, privacy-friendly **open-source Python tools** that run entirely on your own computer.
 
 - 🔩 **Structural analysis:** ANSYS Mechanical & MAPDL (APDL) — ASME VIII-2 stress linearization, limit analysis, mesh convergence (GCI)
 - 📈 **Mechanical vibrations:** FFT, PSD and SRS signal analysis
 - ☀️ **Energy systems:** bifacial PV modelling, view-factor models, techno-economic analysis
 - 🤖 **Machine learning:** XGBoost, Random Forest, LSTM and neural networks for engineering and tabular data
 - 🗄️ **Data engineering:** SQL, ETL and data warehouse work with Oracle Data Integrator
+- 🧰 **Tooling:** command-line Python tools for documents, media, privacy and LLM workflows
 
 ## 🛠️ Tech Stack
 
@@ -19,13 +20,14 @@ I combine **engineering analysis** — finite element analysis, mechanical vibra
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 ![Oracle ODI](https://img.shields.io/badge/Oracle-Data%20Integrator-F80000?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🚀 Featured Projects
+## 🚀 Featured Engineering Projects
 
 ### ☀️ [Light from the Ground — Bifacial PV & Ground Albedo](https://github.com/hanifidikici/g-ne-paneli) · [Live site](https://hanifidikici.github.io/g-ne-paneli/)
 How ground surface type changes the annual yield and return on investment of bifacial PV plants.
@@ -48,6 +50,21 @@ Regression of building heating and cooling loads with Gradient Boosting.
 
 `Python` `Jupyter` `Gradient Boosting`
 
+## 🧰 Open-Source Tools
+
+Single-purpose Python tools, MIT licensed. They work offline wherever possible, so your files never leave your computer.
+
+| Tool | What it does |
+|---|---|
+| [belge-tarayici](https://github.com/hanifidikici/belge-tarayici) | Turns a phone photo of a document into a flat, shadow-free PDF with one command (OpenCV, offline) |
+| [token-diyet](https://github.com/hanifidikici/token-diyet) | Shrinks command output, logs and JSON before they are sent to an LLM — a single-file tool |
+| [wiki-humanizer](https://github.com/hanifidikici/wiki-humanizer) | Finds and cleans AI-writing patterns in Turkish and English text, based on Wikipedia's *Signs of AI writing* |
+| [ders-dokum](https://github.com/hanifidikici/ders-dokum) | Transcribes lecture recordings with timestamps and finds the minute a word was said (Whisper) |
+| [foto-iz](https://github.com/hanifidikici/foto-iz) | Shows and removes location, time and device metadata from photos without losing quality |
+| [link-bak](https://github.com/hanifidikici/link-bak) | Inspects a suspicious link without opening it and points out the real site and the fake part |
+| [abonelik-avcisi](https://github.com/hanifidikici/abonelik-avcisi) | Finds subscriptions and silent price increases in a bank statement |
+| [sohbet-ozeti](https://github.com/hanifidikici/sohbet-ozeti) | Builds a year-in-review summary from WhatsApp chats; messages stay on your computer |
+
 ## 📚 Learning Resources
 
 Interactive, from-scratch study sites (in Turkish) that I build and maintain — all collected at **[hanifidikici.github.io](https://hanifidikici.github.io/)**.
@@ -58,11 +75,10 @@ Interactive, from-scratch study sites (in Turkish) that I build and maintain —
 | [ANSYS Mesh Rehberi](https://hanifidikici.github.io/ansys-mesh-rehberi/) | Element types, mesh quality metrics and convergence |
 | [Sonlu Elemanlar Çalışma Defteri](https://hanifidikici.github.io/sonlu-elemanlar/) | FEM fundamentals and the direct formulation |
 | [Mühendislik Matematiği I](https://hanifidikici.github.io/muhendislik-matematigi-1/) | Vector calculus in 16 lessons with interactive 3D figures |
-| [Mühendislik Matematiği I · Sınav Hazırlığı](https://hanifidikici.github.io/muhendislik-matematigi-sinav/) | Worked exam-style problems, question bank and mock exams |
 
 ## 🇹🇷 Hakkımda
 
-Makine mühendisiyim ve İstanbul Üniversitesi-Cerrahpaşa'da tezli yüksek lisans yapıyorum. Sonlu elemanlar analizi (ANSYS), mekanik titreşim ve enerji sistemleri alanındaki mühendislik bilgimi veri analitiği ve makine öğrenmesiyle birleştiriyorum. Projelerimin çoğu Türkçe raporlu ve etkileşimli sitelidir.
+Makine mühendisiyim ve İstanbul Üniversitesi-Cerrahpaşa'da tezli yüksek lisans yapıyorum. Sonlu elemanlar analizi (ANSYS), mekanik titreşim ve enerji sistemleri alanındaki mühendislik bilgimi veri analitiği ve makine öğrenmesiyle birleştiriyorum. Boş zamanlarımda belgeler, fotoğraflar, gizlilik ve yapay zekâ iş akışları için bilgisayarda çalışan açık kaynak Python araçları geliştiriyorum.
 
 ## 📫 Contact
 
